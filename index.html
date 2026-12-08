@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Design Electronics | Simplifying the Integration of Sophisticated Technology</title>
+  <meta
+    name="description"
+    content="Design Electronics provides customized audio-video, lighting, security, surveillance, and professional home & commercial automation across Niagara, Toronto, and worldwide."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ================= HEADER / NAVIGATION ================= -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#home" class="brand-logo" aria-label="Design Electronics Home">
+        <svg class="logo-svg" viewBox="0 0 280 76" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Design Electronics">
+          <!-- Curved ribbon mark -->
+          <path d="M14 14 C46 18, 66 28, 30 41 C12 47, 22 57, 66 64" stroke="url(#ribbonGradLight)" stroke-width="5.5" stroke-linecap="round" fill="none" />
+          <path d="M14 14 C34 17, 56 26, 40 35 C20 45, 22 57, 66 64" stroke="url(#ribbonGradOrange)" stroke-width="5.5" stroke-linecap="round" fill="none" opacity="0.92" />
+          <!-- Top-left orange node & bottom-right white node -->
+          <circle cx="13" cy="14" r="4" fill="#F38B16" />
+          <circle cx="67" cy="64" r="3.5" fill="#FFFFFF" />
+          <!-- Brand wordmark -->
+          <text x="72" y="29" fill="#F38B16" font-family="'Orbitron', 'Inter', sans-serif" font-size="21" font-weight="600" letter-spacing="0.5">Design</text>
+          <text x="98" y="48" fill="#FFFFFF" font-family="'Orbitron', 'Inter', sans-serif" font-size="19" font-weight="500" letter-spacing="0.5">Electronics</text>
+          <text x="99" y="65" fill="#D5D7DB" font-family="'Inter', sans-serif" font-size="10.2" font-weight="400" letter-spacing="1.1">imagine • invent • integrate</text>
+          <defs>
+            <linearGradient id="ribbonGradOrange" x1="12" y1="14" x2="66" y2="64" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#F7941D" />
+              <stop offset="55%" stop-color="#E87A14" />
+              <stop offset="100%" stop-color="#F7941D" />
+            </linearGradient>
+            <linearGradient id="ribbonGradLight" x1="20" y1="14" x2="66" y2="64" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#9A9EA6" />
+              <stop offset="65%" stop-color="#FFFFFF" />
+              <stop offset="100%" stop-color="#C8CCD4" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="#home" class="nav-link active">HOME</a>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <a href="#who-we-are" class="nav-link" aria-expanded="false">ABOUT</a>
+            <div class="nav-dropdown" role="menu">
+              <a href="#who-we-are" role="menuitem">COMPANY</a>
+              <a href="#quick-links" role="menuitem">SERVICES</a>
+              <a href="#get-started" role="menuitem">CAREERS</a>
+              <a href="#testimonial-section" role="menuitem">HTA CERTIFIED</a>
+            </div>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <a href="#residential-banner" class="nav-link" aria-expanded="false">RESIDENTIAL</a>
+            <div class="nav-dropdown" role="menu">
+              <a href="#residential-banner" role="menuitem">HOME AUTOMATION</a>
+              <a href="#testimonial-section" role="menuitem">HOME THEATERS</a>
+              <a href="#sectors" role="menuitem">LIGHTING &amp; SHADING</a>
+              <a href="#sectors" role="menuitem">SECURITY &amp; AUDIO</a>
+            </div>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <a href="#solutions" class="nav-link" aria-expanded="false">COMMERCIAL</a>
+            <div class="nav-dropdown" role="menu">
+              <a href="#solutions" data-slide-target="0" role="menuitem">CORPORATE</a>
+              <a href="#solutions" data-slide-target="1" role="menuitem">GOVERNMENT</a>
+              <a href="#solutions" data-slide-target="2" role="menuitem">ENTERTAINMENT &amp; ATTRACTIONS</a>
+              <a href="#solutions" data-slide-target="4" role="menuitem">COMMAND &amp; CONTROL CENTERS</a>
+              <a href="#solutions" data-slide-target="5" role="menuitem">HIGHER EDUCATION</a>
+            </div>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <a href="#quick-links" class="nav-link" aria-expanded="false">BRANDS</a>
+            <div class="nav-dropdown" role="menu">
+              <a href="#quick-links" data-modal="brands" role="menuitem">CRESTRON</a>
+              <a href="#quick-links" data-modal="brands" role="menuitem">LUTRON</a>
+              <a href="#quick-links" data-modal="brands" role="menuitem">SONOS &amp; SAVANT</a>
+              <a href="#quick-links" data-modal="brands" role="menuitem">ALL PARTNER BRANDS</a>
+            </div>
+          </li>
+
+          <li class="nav-item">
+            <a href="#quick-links" data-modal="blog" class="nav-link">BLOG</a>
+          </li>
+
+          <li class="nav-item nav-contact-wrap">
+            <a href="#get-started" class="nav-link nav-contact-box">CONTACT</a>
+          </li>
+        </ul>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <a href="#home" class="mobile-link">HOME</a>
+      <a href="#who-we-are" class="mobile-link">ABOUT</a>
+      <a href="#residential-banner" class="mobile-link">RESIDENTIAL</a>
+      <a href="#solutions" class="mobile-link">COMMERCIAL</a>
+      <a href="#quick-links" data-modal="brands" class="mobile-link">BRANDS</a>
+      <a href="#quick-links" data-modal="blog" class="mobile-link">BLOG</a>
+      <a href="#get-started" class="mobile-link mobile-link--accent">CONTACT</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero" id="home">
+      <div class="hero-slides" aria-hidden="true">
+        <div class="hero-slide active" style="background-image: url('assets/hero-kitchen.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('assets/hero-boardroom.jpg');"></div>
+      </div>
+      <div class="hero-scrim"></div>
+
+      <div class="hero-content">
+        <h1 class="hero-title">Simplifying the integration<br />of sophisticated technology.</h1>
+        <div class="hero-actions">
+          <a href="#who-we-are" class="btn-pill btn-pill--white">WHO WE ARE</a>
+          <a href="#get-started" class="btn-pill btn-pill--white">GET STARTED</a>
+        </div>
+      </div>
+
+      <!-- Layered translucent bottom wave transition -->
+      <div class="hero-waves" aria-hidden="true">
+        <svg viewBox="0 0 1440 210" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M0,130 C320,25 680,10 1050,65 C1240,95 1360,118 1440,115 L1440,210 L0,210 Z"
+            fill="rgba(22, 23, 26, 0.45)"
+          />
+          <path
+            d="M0,155 C260,65 560,72 860,135 C1120,188 1310,168 1440,118 L1440,210 L0,210 Z"
+            fill="rgba(22, 23, 26, 0.58)"
+          />
+          <path
+            d="M0,178 C240,105 510,112 790,158 C1080,206 1290,186 1440,134 L1440,210 L0,210 Z"
+            fill="#16171a"
+          />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ================= WHO WE ARE + 3 QUICK LINKS ================= -->
+    <section class="who-section" id="who-we-are">
+      <div class="container">
+        <div class="who-grid">
+          <!-- Interactive Video Card -->
+          <div class="video-card" id="video-card">
+            <div class="video-stage">
+              <div class="video-poster" id="video-poster">
+                <svg class="poster-logo" viewBox="0 0 320 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M18 18 C54 22, 76 34, 36 49 C16 56, 28 68, 76 76" stroke="#6E737D" stroke-width="6.5" stroke-linecap="round" fill="none" />
+                  <path d="M18 18 C40 21, 64 31, 46 42 C24 54, 28 68, 76 76" stroke="#F38B16" stroke-width="6.5" stroke-linecap="round" fill="none" />
+                  <circle cx="17" cy="18" r="4.5" fill="#F38B16" />
+                  <circle cx="77" cy="76" r="4" fill="#6E737D" />
+                  <text x="86" y="36" fill="#F38B16" font-family="'Orbitron', 'Inter', sans-serif" font-size="25" font-weight="600">Design</text>
+                  <text x="116" y="59" fill="#6E737D" font-family="'Orbitron', 'Inter', sans-serif" font-size="23" font-weight="500">Electronics</text>
+                  <text x="118" y="80" fill="#8C919B" font-family="'Inter', sans-serif" font-size="12" letter-spacing="1.4">imagine • invent • integrate</text>
+                </svg>
+              </div>
+              <canvas id="reel-canvas" class="reel-canvas" width="640" height="360" aria-hidden="true"></canvas>
+              <button class="video-center-play" id="video-center-play" aria-label="Play Company Video">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </button>
+            </div>
+
+            <div class="video-controls">
+              <button class="vc-btn" id="vc-play" aria-label="Play or pause video">
+                <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" style="display:none;"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+              </button>
+              <span class="vc-time" id="vc-time">0:00</span>
+              <div class="vc-progress" id="vc-progress" role="slider" aria-label="Video progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <div class="vc-progress-fill" id="vc-progress-fill"></div>
+              </div>
+              <button class="vc-btn" id="vc-mute" aria-label="Mute or unmute">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z"/></svg>
+              </button>
+              <button class="vc-btn" id="vc-fullscreen" aria-label="Fullscreen video">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/></svg>
+              </button>
+              <button class="vc-btn" id="vc-more" aria-label="Video info">
+                <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="6" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="18" r="1.6"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Who We Are Copy -->
+          <div class="who-copy">
+            <h2 class="section-heading">Who We Are</h2>
+            <p class="who-text">
+              As a leader in the commercial and residential integration markets, Design Electronics is a proud provider of
+              customized audio-video, lighting, security, surveillance,
+              <a href="#residential-banner" class="inline-accent">professional home automation</a> and other technologies
+              to businesses and homes in Niagara, Mississauga and the Toronto, Ontario area, and throughout the world.
+              Our team of certified AV consultants, technicians and engineers will work with you through every step of
+              your project to ensure that your entire installation process goes seamlessly and that your technology is
+              customized to your needs.
+            </p>
+            <a href="#sectors" class="arrow-link" data-modal="about">
+              ABOUT US <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Services / Brands / Blog Quick Strip -->
+        <div class="quick-links-row" id="quick-links">
+          <a href="#sectors" class="quick-link-item" data-modal="services">
+            <svg class="mini-mark" viewBox="0 0 70 50" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M10 10 C34 13, 48 20, 22 30 C10 34, 18 41, 48 45" stroke="#8C919B" stroke-width="3.8" stroke-linecap="round"/>
+              <path d="M10 10 C26 12, 42 18, 28 25 C12 32, 18 41, 48 45" stroke="#F38B16" stroke-width="3.8" stroke-linecap="round"/>
+              <circle cx="9" cy="10" r="2.8" fill="#F38B16"/>
+              <circle cx="49" cy="45" r="2.3" fill="#8C919B"/>
+            </svg>
+            <span>Services</span>
+          </a>
+
+          <a href="#quick-links" class="quick-link-item" data-modal="brands">
+            <svg class="mini-mark" viewBox="0 0 70 50" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M10 10 C34 13, 48 20, 22 30 C10 34, 18 41, 48 45" stroke="#8C919B" stroke-width="3.8" stroke-linecap="round"/>
+              <path d="M10 10 C26 12, 42 18, 28 25 C12 32, 18 41, 48 45" stroke="#F38B16" stroke-width="3.8" stroke-linecap="round"/>
+              <circle cx="9" cy="10" r="2.8" fill="#F38B16"/>
+              <circle cx="49" cy="45" r="2.3" fill="#8C919B"/>
+            </svg>
+            <span>Brands</span>
+          </a>
+
+          <a href="#quick-links" class="quick-link-item" data-modal="blog">
+            <svg class="mini-mark" viewBox="0 0 70 50" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M10 10 C34 13, 48 20, 22 30 C10 34, 18 41, 48 45" stroke="#8C919B" stroke-width="3.8" stroke-linecap="round"/>
+              <path d="M10 10 C26 12, 42 18, 28 25 C12 32, 18 41, 48 45" stroke="#F38B16" stroke-width="3.8" stroke-linecap="round"/>
+              <circle cx="9" cy="10" r="2.8" fill="#F38B16"/>
+              <circle cx="49" cy="45" r="2.3" fill="#8C919B"/>
+            </svg>
+            <span>Blog</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SOLUTIONS SHOWCASE CAROUSEL ================= -->
+    <section class="solutions-section" id="solutions">
+      <div class="solutions-dots-bar">
+        <div class="carousel-dots" id="solutions-dots" role="tablist" aria-label="Solutions Carousel"></div>
+      </div>
+
+      <div class="solutions-stage">
+        <div class="solutions-media" id="solutions-media" style="background-image: url('assets/corporate-lounge.jpg');"></div>
+
+        <!-- Curved concave black arc divider + content -->
+        <div class="solutions-panel">
+          <svg class="panel-arc" viewBox="0 0 180 600" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M180,0 L180,600 L140,600 C25,450 25,150 140,0 Z" fill="#000000" />
+            <path d="M140,0 C25,150 25,450 140,600 L95,600 C-15,450 -15,150 95,0 Z" fill="rgba(0, 0, 0, 0.32)" />
+          </svg>
+          <div class="solutions-panel-inner">
+            <h2 class="solutions-title" id="solutions-title">Corporate<br />Solutions</h2>
+            <p class="solutions-desc" id="solutions-desc">
+              Implement a custom commercial audio video installation or building automation system into your
+              Toronto-area business or institution to improve efficiency and enhance the experience for employees and
+              clients alike. Collaboration, security, and more will all be at your fingertips with a single interface.
+            </p>
+            <div class="solutions-links" id="solutions-links"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTORS HORIZONTAL CARD CAROUSEL ================= -->
+    <section class="sectors-section" id="sectors">
+      <div class="sectors-track-wrap">
+        <button class="track-arrow track-arrow--prev" id="sectors-prev" aria-label="Scroll cards left">‹</button>
+        <div class="sectors-track" id="sectors-track">
+          <article class="sector-card">
+            <div class="sector-card-img" style="background-image: url('assets/project-manor.jpg');"></div>
+            <div class="sector-card-body">
+              <h3>Residential</h3>
+              <p>Experience comfort, convenience and luxury with a custom home that intuitively responds to your family's lifestyle through innovative smart technology.</p>
+              <a href="#residential-banner" class="arrow-link" data-sector="residential">LEARN MORE <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="sector-card">
+            <div class="sector-card-img" style="background-image: url('assets/sector-command.jpg');"></div>
+            <div class="sector-card-body">
+              <h3>Command &amp;<br />Control Centers</h3>
+              <p>Monitor key locations with robust security systems and direct consumers with audio video solutions.</p>
+              <a href="#get-started" class="arrow-link" data-sector="command">LEARN MORE <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="sector-card">
+            <div class="sector-card-img" style="background-image: url('assets/sector-corporate.jpg');"></div>
+            <div class="sector-card-body">
+              <h3>Corporate</h3>
+              <p>Streamline business operations with the best in corporate electronics integration solutions that are tailored to your needs.</p>
+              <a href="#get-started" class="arrow-link" data-sector="corporate">LEARN MORE <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="sector-card">
+            <div class="sector-card-img" style="background-image: url('assets/sector-education.jpg');"></div>
+            <div class="sector-card-body">
+              <h3>Higher Education</h3>
+              <p>Engage students with intuitive educational systems integration that responds to the tap of a button for an unforgettable learning experience.</p>
+              <a href="#get-started" class="arrow-link" data-sector="education">LEARN MORE <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="sector-card">
+            <div class="sector-card-img" style="background-image: url('assets/sector-entertainment.jpg');"></div>
+            <div class="sector-card-body">
+              <h3>Entertainment &amp;<br />Attractions</h3>
+              <p>Give visitors an immersive experience with powerful audio-video solutions that bring your exhibits and venues to life.</p>
+              <a href="#get-started" class="arrow-link" data-sector="entertainment">LEARN MORE <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+        <button class="track-arrow track-arrow--next" id="sectors-next" aria-label="Scroll cards right">›</button>
+      </div>
+    </section>
+
+    <!-- ================= BANNER 1: SEAMLESS ROUTINES ================= -->
+    <section class="feature-banner feature-banner--left" id="residential-banner" style="background-image: url('assets/banner-routines.jpg');">
+      <div class="banner-overlay banner-overlay--left"></div>
+      <div class="container banner-inner">
+        <div class="banner-text-box">
+          <h2 class="banner-heading">A Seamless Approach to Your Routines</h2>
+          <p class="banner-sub">Smart Technology Delivers a Helping Hand to Parents</p>
+          <p class="banner-meta">
+            <span class="tour-badge-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </span>
+            Explore What Smarter Living Can Look Like for You
+          </p>
+          <button type="button" class="btn-outline-pill" data-tour="residential">TAKE THE TOUR</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BANNER 2: SEAMLESS WORK ENVIRONMENT ================= -->
+    <section class="feature-banner feature-banner--right" id="commercial-banner" style="background-image: url('assets/banner-work.jpg');">
+      <div class="banner-overlay banner-overlay--right"></div>
+      <div class="container banner-inner banner-inner--right">
+        <div class="banner-text-box">
+          <h2 class="banner-heading">Embrace a Seamless Work Environment</h2>
+          <p class="banner-sub">Enhance Efficiency, Comfort and Engagement throughout the Day</p>
+          <p class="banner-meta">
+            <span class="tour-badge-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </span>
+            Explore How a Smart Environment can Improve Your Day-To-Day
+          </p>
+          <button type="button" class="btn-outline-pill" data-tour="commercial">TAKE THE TOUR</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIAL & FEATURED PROJECT ================= -->
+    <section class="testimonial-section" id="testimonial-section">
+      <div class="container testimonial-grid">
+        <div class="testimonial-col">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <h2 class="testimonial-title">"We hired Design Electronics</h2>
+          <blockquote class="testimonial-quote">
+            for the design and installation of a extensive Crestron smart home system for our custom project in
+            Oakville. Clinton and his team were very knowledgeable, fully transparent and reasonable, and simply a
+            pleasure to work with. The project was completed to strict deadlines and all necessary modifications or
+            issues were resolved quickly and fairly. I would highly recommend Design Electronics for your next dream
+            home project !"
+          </blockquote>
+          <p class="testimonial-author">BOB W.</p>
+        </div>
+
+        <div class="project-col">
+          <article class="project-card">
+            <div class="project-img" style="background-image: url('assets/project-manor.jpg');"></div>
+            <div class="project-body">
+              <h3>Modern Manor</h3>
+              <p>
+                With its stone-lined hallways, automated car lift, and intelligently controlled fireplaces, this home is
+                the definition of Texas luxury. We had the pleasure of providing the homeowners a Crestron smart system
+                that controls and automates everything from 32 audio zones to the hidden touch panels incorporated into
+                stone and marble walls.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GET STARTED CONTACT FORM BANNER ================= -->
+    <section class="contact-banner" id="get-started" style="background-image: url('assets/banner-theater.jpg');">
+      <div class="contact-scrim"></div>
+      <div class="contact-card">
+        <h2 class="contact-title">Get Started</h2>
+        <p class="contact-sub">Connect with our professionals to get started on your project today!</p>
+
+        <form id="contact-form" novalidate>
+          <div class="form-row-2">
+            <input type="text" id="first-name" name="firstName" placeholder="First Name" required aria-label="First Name" />
+            <input type="text" id="last-name" name="lastName" placeholder="Last Name" required aria-label="Last Name" />
+          </div>
+          <div class="form-row">
+            <input type="email" id="email" name="email" placeholder="Enter your email" required aria-label="Email address" />
+          </div>
+          <div class="form-row">
+            <input type="tel" id="phone" name="phone" placeholder="Phone Number" aria-label="Phone Number" />
+          </div>
+          <div class="form-row">
+            <textarea id="message" name="message" rows="3" placeholder="How can we help you?" required aria-label="How can we help you?"></textarea>
+          </div>
+
+          <div class="captcha-block">
+            <label for="captcha-input" class="captcha-label">Verification Code <span class="req">*</span></label>
+            <div class="captcha-box">
+              <span class="captcha-hint">Enter the text in the box below</span>
+              <div class="captcha-input-row">
+                <input type="text" id="captcha-input" name="captcha" required autocomplete="off" aria-label="Verification Code" />
+                <button type="button" id="captcha-refresh" class="captcha-refresh" aria-label="Refresh verification code" title="New code">↻</button>
+              </div>
+              <div class="captcha-canvas-wrap">
+                <canvas id="captcha-canvas" width="240" height="58"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          <button type="submit" class="btn-submit">SUBMIT</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <!-- Left: Logo & Offices -->
+      <div class="footer-col">
+        <a href="#home" class="footer-logo" aria-label="Design Electronics">
+          <svg class="logo-svg" viewBox="0 0 280 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M14 14 C46 18, 66 28, 30 41 C12 47, 22 57, 66 64" stroke="#9A9EA6" stroke-width="5.5" stroke-linecap="round" fill="none" />
+            <path d="M14 14 C34 17, 56 26, 40 35 C20 45, 22 57, 66 64" stroke="#F38B16" stroke-width="5.5" stroke-linecap="round" fill="none" />
+            <circle cx="13" cy="14" r="4" fill="#F38B16" />
+            <circle cx="67" cy="64" r="3.5" fill="#FFFFFF" />
+            <text x="72" y="29" fill="#F38B16" font-family="'Orbitron', 'Inter', sans-serif" font-size="21" font-weight="600">Design</text>
+            <text x="98" y="48" fill="#FFFFFF" font-family="'Orbitron', 'Inter', sans-serif" font-size="19" font-weight="500">Electronics</text>
+            <text x="99" y="65" fill="#D5D7DB" font-family="'Inter', sans-serif" font-size="10.2" letter-spacing="1.1">imagine • invent • integrate</text>
+          </svg>
+        </a>
+
+        <div class="office-block">
+          <h4>HEAD OFFICE</h4>
+          <p>6913 Oakwood Drive<br />Niagara Falls, Ontario<br />L2G 0J3</p>
+        </div>
+
+        <div class="office-block">
+          <h4>GTA BRANCH</h4>
+          <p>60 Atlantic Ave<br />Suite 200<br />Toronto, ON<br />M6K 1X9</p>
+        </div>
+      </div>
+
+      <!-- Middle: Phone -->
+      <div class="footer-col footer-phone-col">
+        <div class="office-block">
+          <h4>PHONE</h4>
+          <p>
+            [T] <a href="tel:9056463333">905-646-3333</a><br />
+            [F] 905-646-7071<br />
+            [TF] <a href="tel:8008673472">800-867-3472</a>
+          </p>
+        </div>
+      </div>
+
+      <!-- Right: Expandable Nav List -->
+      <div class="footer-col footer-nav-col">
+        <ul class="footer-menu">
+          <li><a href="#home">HOME</a></li>
+          <li class="footer-acc">
+            <button type="button" class="footer-acc-btn" aria-expanded="false">
+              <span>ABOUT</span><span class="chev">⌄</span>
+            </button>
+            <div class="footer-acc-panel">
+              <a href="#who-we-are">Company</a>
+              <a href="#quick-links" data-modal="services">Services</a>
+              <a href="#get-started">Careers</a>
+              <a href="#testimonial-section">HTA Certified</a>
+            </div>
+          </li>
+          <li class="footer-acc">
+            <button type="button" class="footer-acc-btn" aria-expanded="false">
+              <span>RESIDENTIAL</span><span class="chev">⌄</span>
+            </button>
+            <div class="footer-acc-panel">
+              <a href="#residential-banner">Smart Home Automation</a>
+              <a href="#testimonial-section">Custom Home Theaters</a>
+              <a href="#sectors">Lighting &amp; Shading</a>
+            </div>
+          </li>
+          <li class="footer-acc">
+            <button type="button" class="footer-acc-btn" aria-expanded="false">
+              <span>COMMERCIAL</span><span class="chev">⌄</span>
+            </button>
+            <div class="footer-acc-panel">
+              <a href="#solutions" data-slide-target="0">Corporate</a>
+              <a href="#solutions" data-slide-target="1">Government</a>
+              <a href="#solutions" data-slide-target="4">Command &amp; Control</a>
+              <a href="#solutions" data-slide-target="5">Higher Education</a>
+            </div>
+          </li>
+          <li class="footer-acc">
+            <button type="button" class="footer-acc-btn" aria-expanded="false">
+              <span>BRANDS</span><span class="chev">⌄</span>
+            </button>
+            <div class="footer-acc-panel">
+              <a href="#quick-links" data-modal="brands">Crestron</a>
+              <a href="#quick-links" data-modal="brands">Lutron</a>
+              <a href="#quick-links" data-modal="brands">Sonos &amp; Savant</a>
+            </div>
+          </li>
+          <li><a href="#quick-links" data-modal="blog">BLOG</a></li>
+          <li><a href="#get-started">CONTACT</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <button type="button" id="back-to-top" class="back-to-top">
+        <span>BACK TO TOP</span>
+        <span class="top-circle" aria-hidden="true">⌃</span>
+      </button>
+    </div>
+  </footer>
+
+  <!-- ================= INTERACTIVE INFO / TOUR MODAL ================= -->
+  <div class="modal-backdrop" id="info-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">×</button>
+      <span class="modal-kicker" id="modal-kicker">DESIGN ELECTRONICS</span>
+      <h3 class="modal-title" id="modal-title">Details</h3>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-actions">
+        <a href="#get-started" class="btn-pill btn-pill--orange" id="modal-cta">GET STARTED</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
